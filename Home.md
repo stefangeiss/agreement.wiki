@@ -4,7 +4,7 @@ Welcome to this wiki guiding you through the online appendix for our book chapte
 # Contents:
 We will tackle the following challenges:
 
-(1) How many (and which) units to include in a coding agreement test? 
+[How many (and which) units to include in a coding agreement test?](https://github.com/stefangeiss/agreement/wiki/How-many-(and-which)-units-to-include-in-a-coding-agreement-test%3F)
 
 (2) How does a coding agreement test (and the data it generates) look like and how does it work?
 
