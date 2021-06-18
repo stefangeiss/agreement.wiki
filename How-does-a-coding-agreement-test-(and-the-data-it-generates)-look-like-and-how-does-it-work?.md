@@ -21,3 +21,56 @@ The ten units are called U. Capital “U” stands for all units, u1 stands for 
 
 The three coders are called C. Capital “C” stands for all coders, c1 stands for coder 1, c2 for coder 2, and so forth (cc for the c-th coder)
 The four variables are called V. Capital “V” stands for all variables, v1 stands for variable 1 (category 1), v2 for variable 2 (category 2), and so forth (vv for the v-th variable). 
+
+## Coding agreement data for variable 1 (“Prime minister mentioned?”)
+
+v1	u1	u2	u3	u4	u5	u6	u7	u8
+
+---------------------------------------------------------------------
+
+C1	0	0	0	0	0	1	1	0
+
+C2	0	0	0	0	0	1	1	1
+
+C3	0	0	0	1	0	1	1	0
+
+
+## Coding agreement data for variable 2 (“Word count”)
+
+v2	u1	u2	u3	u4	u5	u6	u7	u8
+
+---------------------------------------------------------------------
+
+C1	158	44	231	117	301	125	80	46
+
+C2	162	44	234	118	301	128	78	48
+
+C3	177	58	254	135	324	145	97	61
+
+
+## Coding agreement data for variable 3 (“Sentiment towards Prime minister?”)
+
+v3	u1	u2	u3	u4	u5	u6	u7	u8
+
+---------------------------------------------------------------------
+
+C1	3	3	3	3	4	5	1	2
+
+C2	3	3	4	2	4	5	1	1
+
+C3	3	3	3	3	5	5	1	3
+
+
+## Coding agreement data for variable 4 (“Main topic?”)
+
+v3	u1	u2	u3	u4	u5	u6	u7	u8
+
+---------------------------------------------------------------------
+
+C1	1	1	2	3	4	1	1	2
+
+C2	1	2	2	3	4	4	1	4
+
+C3	1	1	2	1	1	1	1	2
+
+
