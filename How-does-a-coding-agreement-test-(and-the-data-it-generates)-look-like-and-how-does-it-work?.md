@@ -24,11 +24,6 @@ The four variables are called V. Capital “V” stands for all variables, v1 st
 
 ## Coding agreement data for variable 1 (“Prime minister mentioned?”)
 
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
 |v1	|u1	|u2	|u3	|u4	|u5	|u6	|u7	|u8|
 |-------|-------|-------|-------|-------|-------|-------|-------|--------|
 |C1	|0	|0	|0	|0	|0	|1	|1	|0|
